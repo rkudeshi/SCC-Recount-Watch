@@ -1,6 +1,6 @@
 {
  "election_name": "November 3, 2026 General Election",
- "results_timestamp": "11/25/2026 4:08:39 PM PST",
+ "results_timestamp": "11/30/2026 4:45:09 PM PST",
  "contests": [
   {
    "type": "candidate",
@@ -50,30 +50,30 @@
    "threshold": 0.55,
    "threshold_label": "55%",
    "passing": false,
-   "yes_share": 54.73604893400115,
+   "yes_share": 54.73805513695594,
    "rows": [
     {
      "name": "Yes",
-     "votes": 12349,
+     "votes": 12350,
      "winner": false,
-     "pct_ballots": 52.321837132446404,
-     "pct_votes": 54.736048934001154
+     "pct_ballots": 52.32385713680464,
+     "pct_votes": 54.73805513695594
     },
     {
      "name": "No",
      "votes": 10212,
      "winner": true,
-     "pct_ballots": 43.2675197017202,
-     "pct_votes": 45.263951065998846
+     "pct_ballots": 43.265686565267124,
+     "pct_votes": 45.26194486304406
     }
    ],
-   "candidate_votes": 22561,
+   "candidate_votes": 22562,
    "undervotes": 1041,
    "overvotes": 0,
-   "ballots_cast": 23602,
-   "margin": 132,
-   "pct": 0.5592746377425641,
-   "site_pct": -0.2639510659988602,
+   "ballots_cast": 23603,
+   "margin": 131,
+   "pct": 0.5550141931110452,
+   "site_pct": -0.2619448630440644,
    "tier": 2,
    "key": "128",
    "precincts_reporting": "26",
@@ -354,28 +354,28 @@
      "name": "Rudy J. Rodriguez",
      "votes": 9260,
      "winner": true,
-     "pct_ballots": 40.9589525831564,
+     "pct_ballots": 40.95714096156398,
      "pct_votes": 25.39699953374839
     },
     {
      "name": "Marc Cooper",
      "votes": 9189,
      "winner": true,
-     "pct_ballots": 40.644904458598724,
+     "pct_ballots": 40.64310672740944,
      "pct_votes": 25.202270919612737
     },
     {
      "name": "Steven Sanchez",
      "votes": 9141,
      "winner": true,
-     "pct_ballots": 40.432590233545646,
+     "pct_ballots": 40.43080189305144,
      "pct_votes": 25.070623405830887
     },
     {
      "name": "Gilbert Borrayo",
      "votes": 8871,
      "winner": false,
-     "pct_ballots": 39.23832271762208,
+     "pct_ballots": 39.23658719978769,
      "pct_votes": 24.330106140807988
     },
     {
@@ -388,11 +388,11 @@
     }
    ],
    "candidate_votes": 36461,
-   "undervotes": 31324,
+   "undervotes": 31327,
    "overvotes": 39,
-   "ballots_cast": 22608,
+   "ballots_cast": 22609,
    "margin": 270,
-   "pct": 1.194267515923567,
+   "pct": 1.1942146932637445,
    "site_pct": 0.7405172650229012,
    "tier": 3,
    "last_winner": "Steven Sanchez",
@@ -606,15 +606,15 @@
      "name": "Michelle Nelson",
      "votes": 1968,
      "winner": true,
-     "pct_ballots": 45.356072827840514,
-     "pct_votes": 52.648475120385235
+     "pct_ballots": 45.345622119815665,
+     "pct_votes": 52.634394223054294
     },
     {
      "name": "Daniel Harney",
-     "votes": 1770,
+     "votes": 1771,
      "winner": false,
-     "pct_ballots": 40.79280940308827,
-     "pct_votes": 47.351524879614765
+     "pct_ballots": 40.806451612903224,
+     "pct_votes": 47.365605776945706
     },
     {
      "name": "Write-in",
@@ -625,13 +625,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 3738,
+   "candidate_votes": 3739,
    "undervotes": 599,
    "overvotes": 2,
-   "ballots_cast": 4339,
-   "margin": 198,
-   "pct": 4.563263424752247,
-   "site_pct": 5.296950240770466,
+   "ballots_cast": 4340,
+   "margin": 197,
+   "pct": 4.539170506912442,
+   "site_pct": 5.268788446108585,
    "tier": 3,
    "last_winner": "Michelle Nelson",
    "first_loser": "Daniel Harney",
@@ -807,59 +807,59 @@
    "rows": [
     {
      "name": "IdaRose Sylvester",
-     "votes": 11312,
+     "votes": 11313,
      "winner": true,
-     "pct_ballots": 39.9294034592305,
-     "pct_votes": 18.230165509016775
+     "pct_ballots": 39.93152377254597,
+     "pct_votes": 18.23089567151191
     },
     {
      "name": "Erik Poicon",
-     "votes": 9519,
+     "votes": 9520,
      "winner": true,
-     "pct_ballots": 33.60042357924462,
-     "pct_votes": 15.3406069201141
+     "pct_ballots": 33.60276728671773,
+     "pct_votes": 15.341476778289877
     },
     {
      "name": "Silja Paymer",
      "votes": 9507,
      "winner": true,
-     "pct_ballots": 33.558065654782915,
-     "pct_votes": 15.321267989234661
+     "pct_ballots": 33.55688115491864,
+     "pct_votes": 15.320527282689271
     },
     {
      "name": "Robert Cox",
-     "votes": 8955,
+     "votes": 8956,
      "winner": false,
-     "pct_ballots": 31.609601129544654,
-     "pct_votes": 14.431677168780519
+     "pct_ballots": 31.61201510712647,
+     "pct_votes": 14.432590969155896
     },
     {
      "name": "Paul Donahue",
      "votes": 8090,
      "winner": false,
-     "pct_ballots": 28.556300741263676,
-     "pct_votes": 13.037662567887706
+     "pct_ballots": 28.5552927888179,
+     "pct_votes": 13.037032262223224
     },
     {
      "name": "James Kuszmaul",
      "votes": 7274,
      "winner": false,
-     "pct_ballots": 25.675961877867984,
-     "pct_votes": 11.72261526808593
+     "pct_ballots": 25.675055592813525,
+     "pct_votes": 11.722048538369807
     },
     {
      "name": "Alex Amoroso",
      "votes": 4782,
      "winner": false,
-     "pct_ballots": 16.879632897988,
-     "pct_votes": 7.706563955455996
+     "pct_ballots": 16.87903709717271,
+     "pct_votes": 7.70619138169981
     },
     {
      "name": "Samuel Ali",
      "votes": 2612,
      "winner": false,
-     "pct_ballots": 9.219908224496999,
-     "pct_votes": 4.209440621424312
+     "pct_ballots": 9.219582789170873,
+     "pct_votes": 4.209237116060206
     },
     {
      "name": "Write-in",
@@ -870,13 +870,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 62051,
+   "candidate_votes": 62054,
    "undervotes": 22732,
    "overvotes": 207,
-   "ballots_cast": 28330,
-   "margin": 552,
-   "pct": 1.9484645252382633,
-   "site_pct": 0.8895908204541425,
+   "ballots_cast": 28331,
+   "margin": 551,
+   "pct": 1.944866047792171,
+   "site_pct": 0.8879363135333742,
    "tier": 0,
    "last_winner": "Silja Paymer",
    "first_loser": "Robert Cox",
@@ -893,15 +893,15 @@
      "name": "Phuong Tran Nguyen",
      "votes": 28240,
      "winner": true,
-     "pct_ballots": 44.25291859280733,
-     "pct_votes": 51.2327425119283
+     "pct_ballots": 44.25222514729848,
+     "pct_votes": 51.23181306919197
     },
     {
      "name": "Milan Balinton",
-     "votes": 26881,
+     "votes": 26882,
      "winner": false,
-     "pct_ballots": 42.12332523701324,
-     "pct_votes": 48.7672574880717
+     "pct_ballots": 42.12423216748151,
+     "pct_votes": 48.76818693080803
     },
     {
      "name": "Write-in",
@@ -912,13 +912,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 55121,
+   "candidate_votes": 55122,
    "undervotes": 8671,
    "overvotes": 23,
-   "ballots_cast": 63815,
-   "margin": 1359,
-   "pct": 2.1295933557940923,
-   "site_pct": 2.465485023856606,
+   "ballots_cast": 63816,
+   "margin": 1358,
+   "pct": 2.1279929798169737,
+   "site_pct": 2.4636261383839484,
    "tier": 0,
    "last_winner": "Phuong Tran Nguyen",
    "first_loser": "Milan Balinton",
@@ -933,31 +933,31 @@
    "rows": [
     {
      "name": "Bryan Harvey Johnson",
-     "votes": 11080,
+     "votes": 11081,
      "winner": true,
-     "pct_ballots": 52.2099707850344,
-     "pct_votes": 27.83709770620305
+     "pct_ballots": 52.21222258870094,
+     "pct_votes": 27.838910662245002
     },
     {
      "name": "Vaishali \"Shali\" Sirkay",
      "votes": 10434,
      "winner": true,
-     "pct_ballots": 49.16595985298275,
-     "pct_votes": 26.2141044644876
+     "pct_ballots": 49.16364321726429,
+     "pct_votes": 26.213445884835696
     },
     {
      "name": "David Poll",
      "votes": 9376,
      "winner": true,
-     "pct_ballots": 44.18056733578362,
-     "pct_votes": 23.556013365826697
+     "pct_ballots": 44.1784856052396,
+     "pct_votes": 23.555421565671793
     },
     {
      "name": "Brandon Stroy",
      "votes": 8913,
      "winner": false,
-     "pct_ballots": 41.998869098105736,
-     "pct_votes": 22.392784463482652
+     "pct_ballots": 41.99689016632898,
+     "pct_votes": 22.392221887247512
     },
     {
      "name": "Write-in",
@@ -968,13 +968,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 39803,
-   "undervotes": 23833,
+   "candidate_votes": 39804,
+   "undervotes": 23835,
    "overvotes": 30,
-   "ballots_cast": 21222,
+   "ballots_cast": 21223,
    "margin": 463,
-   "pct": 2.1816982376778813,
-   "site_pct": 1.1632289023440445,
+   "pct": 2.181595438910616,
+   "site_pct": 1.163199678424279,
    "tier": 0,
    "last_winner": "David Poll",
    "first_loser": "Brandon Stroy",
@@ -1145,28 +1145,28 @@
      "name": "Devon Conley",
      "votes": 11423,
      "winner": true,
-     "pct_ballots": 46.53332247026234,
+     "pct_ballots": 46.5314269420343,
      "pct_votes": 33.45242627463613
     },
     {
      "name": "William Lambert",
      "votes": 8991,
      "winner": true,
-     "pct_ballots": 36.626201727228285,
+     "pct_ballots": 36.62470976414518,
      "pct_votes": 26.330277916068763
     },
     {
      "name": "Sundar Subbarayan",
      "votes": 8013,
      "winner": false,
-     "pct_ballots": 32.642170441583836,
+     "pct_ballots": 32.6408407674447,
      "pct_votes": 23.466190294901455
     },
     {
      "name": "Quintin Riis",
      "votes": 5720,
      "winner": false,
-     "pct_ballots": 23.301287273912337,
+     "pct_ballots": 23.30033809931158,
      "pct_votes": 16.75110551439365
     },
     {
@@ -1179,11 +1179,11 @@
     }
    ],
    "candidate_votes": 34147,
-   "undervotes": 14889,
+   "undervotes": 14891,
    "overvotes": 60,
-   "ballots_cast": 24548,
+   "ballots_cast": 24549,
    "margin": 978,
-   "pct": 3.9840312856444515,
+   "pct": 3.9838689967004766,
    "site_pct": 2.864087621167306,
    "tier": 0,
    "last_winner": "William Lambert",
@@ -1278,14 +1278,14 @@
      "name": "Genny Altwer",
      "votes": 17148,
      "winner": true,
-     "pct_ballots": 46.27715557954392,
+     "pct_ballots": 46.27590673575129,
      "pct_votes": 53.51224840068654
     },
     {
      "name": "Gordon Chester",
      "votes": 14897,
      "winner": false,
-     "pct_ballots": 40.202401835109974,
+     "pct_ballots": 40.20131692573403,
      "pct_votes": 46.48775159931346
     },
     {
@@ -1298,11 +1298,11 @@
     }
    ],
    "candidate_votes": 32045,
-   "undervotes": 5005,
+   "undervotes": 5006,
    "overvotes": 5,
-   "ballots_cast": 37055,
+   "ballots_cast": 37056,
    "margin": 2251,
-   "pct": 6.074753744433949,
+   "pct": 6.0745898100172715,
    "site_pct": 7.024496801373069,
    "tier": 0,
    "last_winner": "Genny Altwer",
@@ -1523,14 +1523,14 @@
      "name": "Susan Oster Fish",
      "votes": 11602,
      "winner": true,
-     "pct_ballots": 43.17023255813953,
+     "pct_ballots": 43.16862628367316,
      "pct_votes": 54.22002056266941
     },
     {
      "name": "Doug Robb",
      "votes": 9796,
      "winner": false,
-     "pct_ballots": 36.45023255813953,
+     "pct_ballots": 36.448876320881084,
      "pct_votes": 45.77997943733059
     },
     {
@@ -1543,11 +1543,11 @@
     }
    ],
    "candidate_votes": 21398,
-   "undervotes": 5469,
+   "undervotes": 5470,
    "overvotes": 8,
-   "ballots_cast": 26875,
+   "ballots_cast": 26876,
    "margin": 1806,
-   "pct": 6.72,
+   "pct": 6.719749962792082,
    "site_pct": 8.440041125338817,
    "tier": 0,
    "last_winner": "Susan Oster Fish",
@@ -2207,17 +2207,17 @@
    "rows": [
     {
      "name": "John L. Varela",
-     "votes": 48150,
+     "votes": 48151,
      "winner": true,
-     "pct_ballots": 46.887324355116704,
-     "pct_votes": 58.004360867836795
+     "pct_ballots": 46.8878415486786,
+     "pct_votes": 58.004866766250665
     },
     {
      "name": "Jimmy Forbis",
      "votes": 34861,
      "winner": false,
-     "pct_ballots": 33.9468123435872,
-     "pct_votes": 41.995639132163205
+     "pct_ballots": 33.946481780824584,
+     "pct_votes": 41.995133233749335
     },
     {
      "name": "Write-in",
@@ -2228,13 +2228,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 83011,
+   "candidate_votes": 83012,
    "undervotes": 19654,
    "overvotes": 28,
-   "ballots_cast": 102693,
-   "margin": 13289,
-   "pct": 12.94051201152951,
-   "site_pct": 16.008721735673586,
+   "ballots_cast": 102694,
+   "margin": 13290,
+   "pct": 12.941359767854014,
+   "site_pct": 16.009733532501325,
    "tier": 0,
    "last_winner": "John L. Varela",
    "first_loser": "Jimmy Forbis",
@@ -2291,17 +2291,17 @@
    "rows": [
     {
      "name": "Pete Dailey",
-     "votes": 52221,
+     "votes": 52222,
      "winner": true,
-     "pct_ballots": 46.029563423857,
-     "pct_votes": 58.60942760942761
+     "pct_ballots": 46.029633416480834,
+     "pct_votes": 58.609892144869306
     },
     {
      "name": "Rebecca Eisenberg",
      "votes": 36879,
      "winner": false,
-     "pct_ballots": 32.50654467567496,
-     "pct_votes": 41.39057239057239
+     "pct_ballots": 32.50597163583158,
+     "pct_votes": 41.390107855130694
     },
     {
      "name": "Write-in",
@@ -2312,13 +2312,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 89100,
-   "undervotes": 24306,
+   "candidate_votes": 89101,
+   "undervotes": 24307,
    "overvotes": 45,
-   "ballots_cast": 113451,
-   "margin": 15342,
-   "pct": 13.523018748182034,
-   "site_pct": 17.218855218855218,
+   "ballots_cast": 113453,
+   "margin": 15343,
+   "pct": 13.523661780649256,
+   "site_pct": 17.219784289738612,
    "tier": 0,
    "last_winner": "Pete Dailey",
    "first_loser": "Rebecca Eisenberg",
@@ -2515,17 +2515,17 @@
    "rows": [
     {
      "name": "Raeena S. Lari",
-     "votes": 48235,
+     "votes": 48236,
      "winner": true,
-     "pct_ballots": 48.37819947043248,
-     "pct_votes": 59.01316433395321
+     "pct_ballots": 48.37871721578657,
+     "pct_votes": 59.01366578171452
     },
     {
      "name": "Karla Dominguez Vega",
      "votes": 33501,
      "winner": false,
-     "pct_ballots": 33.60045735376715,
-     "pct_votes": 40.98683566604679
+     "pct_ballots": 33.60012035504739,
+     "pct_votes": 40.98633421828548
     },
     {
      "name": "Write-in",
@@ -2536,13 +2536,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 81736,
+   "candidate_votes": 81737,
    "undervotes": 17920,
    "overvotes": 48,
-   "ballots_cast": 99704,
-   "margin": 14734,
-   "pct": 14.77774211666533,
-   "site_pct": 18.02632866790643,
+   "ballots_cast": 99705,
+   "margin": 14735,
+   "pct": 14.77859686073918,
+   "site_pct": 18.027331563429048,
    "tier": 0,
    "last_winner": "Raeena S. Lari",
    "first_loser": "Karla Dominguez Vega",
@@ -3032,30 +3032,30 @@
    "threshold": 0.5,
    "threshold_label": "majority",
    "passing": false,
-   "yes_share": 40.248064050400316,
+   "yes_share": 40.25198503838834,
    "rows": [
     {
      "name": "Yes",
-     "votes": 6133,
+     "votes": 6134,
      "winner": false,
-     "pct_ballots": 38.09553388409218,
-     "pct_votes": 40.248064050400316
+     "pct_ballots": 38.099378881987576,
+     "pct_votes": 40.25198503838835
     },
     {
      "name": "No",
      "votes": 9105,
      "winner": true,
-     "pct_ballots": 56.556307845207776,
-     "pct_votes": 59.751935949599684
+     "pct_ballots": 56.5527950310559,
+     "pct_votes": 59.74801496161165
     }
    ],
-   "candidate_votes": 15238,
+   "candidate_votes": 15239,
    "undervotes": 859,
    "overvotes": 2,
-   "ballots_cast": 16099,
-   "margin": 2972,
-   "pct": 18.460773961115596,
-   "site_pct": -9.751935949599684,
+   "ballots_cast": 16100,
+   "margin": 2971,
+   "pct": 18.453416149068325,
+   "site_pct": -9.74801496161166,
    "tier": 0,
    "key": "119",
    "precincts_reporting": "14",
@@ -3068,17 +3068,17 @@
    "rows": [
     {
      "name": "Bien Doan",
-     "votes": 12731,
+     "votes": 12732,
      "winner": true,
-     "pct_ballots": 53.35931933442307,
-     "pct_votes": 60.7105388650453
+     "pct_ballots": 53.36127409891031,
+     "pct_votes": 60.71241237899957
     },
     {
      "name": "Van Le",
      "votes": 8239,
      "winner": false,
-     "pct_ballots": 34.53204241585984,
-     "pct_votes": 39.2894611349547
+     "pct_ballots": 34.530595138306786,
+     "pct_votes": 39.28758762100043
     },
     {
      "name": "Write-in",
@@ -3089,13 +3089,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 20970,
+   "candidate_votes": 20971,
    "undervotes": 2863,
    "overvotes": 26,
-   "ballots_cast": 23859,
-   "margin": 4492,
-   "pct": 18.827276918563225,
-   "site_pct": 21.421077730090605,
+   "ballots_cast": 23860,
+   "margin": 4493,
+   "pct": 18.83067896060352,
+   "site_pct": 21.42482475799914,
    "tier": 0,
    "last_winner": "Bien Doan",
    "first_loser": "Van Le",
@@ -3189,21 +3189,21 @@
      "name": "Thida Cornes",
      "votes": 3992,
      "winner": true,
-     "pct_ballots": 45.51362444419109,
+     "pct_ballots": 45.50843593251254,
      "pct_votes": 56.95534313026109
     },
     {
      "name": "Sanjay Dave",
      "votes": 1795,
      "winner": false,
-     "pct_ballots": 20.465169307946642,
+     "pct_ballots": 20.46283629730962,
      "pct_votes": 25.609930089884433
     },
     {
      "name": "Catherine Vonnegut",
      "votes": 1222,
      "winner": false,
-     "pct_ballots": 13.932276821343063,
+     "pct_ballots": 13.930688554491564,
      "pct_votes": 17.434726779854472
     },
     {
@@ -3216,11 +3216,11 @@
     }
    ],
    "candidate_votes": 7009,
-   "undervotes": 1727,
+   "undervotes": 1728,
    "overvotes": 35,
-   "ballots_cast": 8771,
+   "ballots_cast": 8772,
    "margin": 2197,
-   "pct": 25.048455136244442,
+   "pct": 25.04559963520292,
    "site_pct": 31.34541304037666,
    "tier": 0,
    "last_winner": "Thida Cornes",
@@ -3368,30 +3368,30 @@
    "threshold": 0.5,
    "threshold_label": "majority",
    "passing": true,
-   "yes_share": 65.80238624038014,
+   "yes_share": 65.80415246358847,
    "rows": [
     {
      "name": "Yes",
-     "votes": 12740,
+     "votes": 12741,
      "winner": true,
-     "pct_ballots": 63.250918478800514,
-     "pct_votes": 65.80238624038014
+     "pct_ballots": 63.25274288834831,
+     "pct_votes": 65.80415246358847
     },
     {
      "name": "No",
      "votes": 6621,
      "winner": false,
-     "pct_ballots": 32.871611557938635,
-     "pct_votes": 34.197613759619856
+     "pct_ballots": 32.86997964553443,
+     "pct_votes": 34.19584753641153
     }
    ],
-   "candidate_votes": 19361,
+   "candidate_votes": 19362,
    "undervotes": 779,
    "overvotes": 2,
-   "ballots_cast": 20142,
-   "margin": 6119,
-   "pct": 30.37930692086188,
-   "site_pct": 15.802386240380144,
+   "ballots_cast": 20143,
+   "margin": 6120,
+   "pct": 30.38276324281388,
+   "site_pct": 15.804152463588466,
    "tier": 0,
    "key": "117",
    "precincts_reporting": "18",
@@ -3530,17 +3530,17 @@
    "rows": [
     {
      "name": "Gabriel Gutierrez",
-     "votes": 7734,
+     "votes": 7735,
      "winner": true,
-     "pct_ballots": 57.38665875194776,
-     "pct_votes": 70.91509260957271
+     "pct_ballots": 57.389820448137705,
+     "pct_votes": 70.91775923718713
     },
     {
      "name": "Shahida S. Merchant",
      "votes": 3172,
      "winner": false,
-     "pct_ballots": 23.536395340209246,
-     "pct_votes": 29.084907390427286
+     "pct_ballots": 23.534649057723698,
+     "pct_votes": 29.082240762812873
     },
     {
      "name": "Write-in",
@@ -3551,13 +3551,13 @@
      "pct_votes": 0.0
     }
    ],
-   "candidate_votes": 10906,
+   "candidate_votes": 10907,
    "undervotes": 2569,
    "overvotes": 2,
-   "ballots_cast": 13477,
-   "margin": 4562,
-   "pct": 33.85026341173852,
-   "site_pct": 41.83018521914543,
+   "ballots_cast": 13478,
+   "margin": 4563,
+   "pct": 33.85517139041401,
+   "site_pct": 41.835518474374254,
    "tier": 0,
    "last_winner": "Gabriel Gutierrez",
    "first_loser": "Shahida S. Merchant",
@@ -3648,30 +3648,30 @@
    "threshold": 0.5,
    "threshold_label": "majority",
    "passing": true,
-   "yes_share": 71.32829580760232,
+   "yes_share": 71.32939552009819,
    "rows": [
     {
      "name": "Yes",
-     "votes": 18596,
+     "votes": 18597,
      "winner": true,
-     "pct_ballots": 65.68007629004344,
-     "pct_votes": 71.32829580760232
+     "pct_ballots": 65.68128840856113,
+     "pct_votes": 71.32939552009819
     },
     {
      "name": "No",
      "votes": 7475,
      "winner": false,
-     "pct_ballots": 26.401299756295696,
-     "pct_votes": 28.671704192397684
+     "pct_ballots": 26.40036730945822,
+     "pct_votes": 28.67060447990181
     }
    ],
-   "candidate_votes": 26071,
+   "candidate_votes": 26072,
    "undervotes": 2240,
    "overvotes": 2,
-   "ballots_cast": 28313,
-   "margin": 11121,
-   "pct": 39.278776533747745,
-   "site_pct": 21.328295807602316,
+   "ballots_cast": 28314,
+   "margin": 11122,
+   "pct": 39.28092109910292,
+   "site_pct": 21.32939552009819,
    "tier": 0,
    "key": "120",
    "precincts_reporting": "17",
@@ -3872,30 +3872,30 @@
    "threshold": 0.5,
    "threshold_label": "majority",
    "passing": true,
-   "yes_share": 79.43935840205796,
+   "yes_share": 79.4401361830906,
    "rows": [
     {
      "name": "Yes",
-     "votes": 20999,
+     "votes": 21000,
      "winner": true,
-     "pct_ballots": 74.16734362307068,
-     "pct_votes": 79.43935840205796
+     "pct_ballots": 74.1682559864378,
+     "pct_votes": 79.4401361830906
     },
     {
      "name": "No",
      "votes": 5435,
      "winner": false,
-     "pct_ballots": 19.196128986684563,
-     "pct_votes": 20.560641597942045
+     "pct_ballots": 19.19545101363283,
+     "pct_votes": 20.5598638169094
     }
    ],
-   "candidate_votes": 26434,
+   "candidate_votes": 26435,
    "undervotes": 1876,
    "overvotes": 3,
-   "ballots_cast": 28313,
-   "margin": 15564,
-   "pct": 54.971214636386115,
-   "site_pct": 29.439358402057962,
+   "ballots_cast": 28314,
+   "margin": 15565,
+   "pct": 54.97280497280497,
+   "site_pct": 29.4401361830906,
    "tier": 0,
    "key": "121",
    "precincts_reporting": "17",
@@ -3942,30 +3942,30 @@
    "threshold": 0.5,
    "threshold_label": "majority",
    "passing": true,
-   "yes_share": 91.67531157185692,
+   "yes_share": 91.67554816614799,
    "rows": [
     {
      "name": "Yes",
-     "votes": 64511,
+     "votes": 64513,
      "winner": true,
-     "pct_ballots": 81.39470330696342,
-     "pct_votes": 91.67531157185692
+     "pct_ballots": 81.39517278794837,
+     "pct_votes": 91.67554816614799
     },
     {
      "name": "No",
      "votes": 5858,
      "winner": false,
-     "pct_ballots": 7.391145261617271,
-     "pct_votes": 8.324688428143075
+     "pct_ballots": 7.390958755472565,
+     "pct_votes": 8.324451833852013
     }
    ],
-   "candidate_votes": 70369,
+   "candidate_votes": 70371,
    "undervotes": 8882,
    "overvotes": 6,
-   "ballots_cast": 79257,
-   "margin": 58653,
-   "pct": 74.00355804534615,
-   "site_pct": 41.67531157185692,
+   "ballots_cast": 79259,
+   "margin": 58655,
+   "pct": 74.0042140324758,
+   "site_pct": 41.67554816614799,
    "tier": 0,
    "key": "134",
    "precincts_reporting": "73",
